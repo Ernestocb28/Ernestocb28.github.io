@@ -1500,23 +1500,40 @@ img {
 }
 
 @media screen and (max-width: 600px) {
+  #projects-swiper {
+    padding: 0 1.5rem 3rem;
+  }
+
   #projects-swiper .project-container {
-    flex-direction: column;
+    display: flex !important;
+    flex-direction: column !important;
     align-items: stretch;
+    width: 100% !important;
+    max-width: none;
+    margin: 1.5rem auto 0 !important;
     gap: 1rem;
     padding: 1.5rem 1rem;
   }
 
   #projects-swiper .about-project {
+    order: 1;
     max-width: none !important;
     margin: 0 !important;
     padding: 0 !important;
   }
 
   #projects-swiper .video-wrapper {
+    order: 2;
     width: 100% !important;
     top: 0 !important;
     left: 0 !important;
+  }
+
+  #projects-swiper .video-wrapper video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
   }
 
   #projects-swiper .swiper-button-prev {
