@@ -1241,6 +1241,7 @@ img{
 #projects-swiper {
     position: relative;
     overflow: hidden;
+    touch-action: pan-y;
     padding: 0 3rem 3rem;
 }
 
